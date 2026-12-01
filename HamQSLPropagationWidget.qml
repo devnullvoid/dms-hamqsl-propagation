@@ -4,6 +4,7 @@ import qs.Common
 import qs.Modules.Plugins
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -261,7 +262,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.lastError ? "cloud_off" : "wb_sunny"
                 size: root.iconSize
                 color: root.lastError ? Theme.error : root.qualityColor(root.conditionFor(root.bandGroup, root.activeTime))
@@ -284,7 +285,7 @@ PluginComponent {
         Column {
             spacing: 2
 
-            DankIcon {
+            DIcon {
                 name: root.lastError ? "cloud_off" : "wb_sunny"
                 size: root.iconSize
                 color: root.lastError ? Theme.error : root.qualityColor(root.conditionFor(root.bandGroup, root.activeTime))
@@ -413,7 +414,7 @@ PluginComponent {
                     width: parent.width
                     spacing: Theme.spacingS
 
-                    DankIcon {
+                    DIcon {
                         name: root.lastError ? "cloud_off" : "wb_sunny"
                         size: Theme.iconSize
                         color: root.lastError ? Theme.error : Theme.primary
@@ -453,7 +454,7 @@ PluginComponent {
                         color: refreshMouse.containsMouse ? Theme.surfaceContainerHighest : Theme.surfaceContainerHigh
                         anchors.verticalCenter: parent.verticalCenter
 
-                        DankIcon {
+                        DIcon {
                             name: "refresh"
                             size: 18
                             color: Theme.primary
