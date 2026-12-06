@@ -2,7 +2,7 @@
   "id": "hamqslPropagation",
   "name": "HamQSL Propagation",
   "description": "DankBar widget for HamQSL solar-terrestrial and ham radio propagation data",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "devnullvoid",
   "icon": "wb_sunny",
   "type": "widget",
